@@ -1,0 +1,22 @@
+{
+  "seeds": 8,
+  "labelled": 150,
+  "unlabelled": 3000,
+  "adaptation_examples": 120,
+  "one teacher": 0.8134,
+  "small model, labels only": 0.8063,
+  "small model, distilled": 0.8177,
+  "distilled, 8-bit": 0.8177,
+  "teacher_parameters": 1578150.0,
+  "student_parameters": 33326.0,
+  "teacher_kb": 6164.6484,
+  "file_kb": 40.7311,
+  "ms_per_message": 0.1339,
+  "new domain, before": 0.2622,
+  "new domain, LoRA": 0.7651,
+  "new domain, full fine-tune": 0.7541,
+  "old domain, LoRA on": 0.6859,
+  "old domain, LoRA removed": 0.8177,
+  "old domain, full fine-tune": 0.8066,
+  "adapter_parameters": 8536.0
+}
