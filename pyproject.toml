@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tinyexpert"
+version = "0.1.0"
+description = "Distills, adapts and quantizes tiny specialist text models that run offline on a CPU."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Harshita Phulwani" }]
+keywords = ["distillation", "lora", "quantization", "edge-ai"]
+dependencies = ["numpy>=1.24"]
+
+[project.scripts]
+tinyexpert = "tinyexpert.cli:main"
+
+[project.urls]
+Repository = "https://github.com/harshita-phulwani/tinyexpert"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+tinyexpert = ["data/*", "web/*"]
